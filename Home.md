@@ -5,3 +5,5 @@ Welcome to the test-CAS wiki!
 [Kroeker SageMath bug reports ](http://trac.sagemath.org/query?status=needs_info&status=needs_review&status=needs_work&status=new&status=positive_review&type=defect&reporter=~kroeker&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&order=priority)
 
 [Kroeker Singular bug reports](http://www.singular.uni-kl.de:8002/trac/query?status=assigned&status=closed&status=new&status=reopened&reporter=~kroeker&col=id&col=summary&col=reporter&col=status&col=owner&col=type&col=priority&col=milestone&desc=1&order=id)
+
+[Track my Singular upstream bug reports](https://github.com/jakobkroeker/test_singular/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
