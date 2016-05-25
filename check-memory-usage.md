@@ -1,10 +1,11 @@
-use
 
 /usr/bin/time
 
-tstime
+ps_mem.py (https://github.com/pixelb/ps_mem)
 
-use ps_mem.py
+memusage ( glibc-utils )
+
+tstime (n.a.?)
 
 http://www.ceus-now.com/measuring-ram-usage-of-a-program/
 
