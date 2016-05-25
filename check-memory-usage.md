@@ -5,6 +5,8 @@ ps_mem.py (https://github.com/pixelb/ps_mem)
 
 memusage ( glibc-utils )
 
+rmemusage (https://github.com/voidah/rmemusage)
+
 tstime (n.a.?)
 
 http://www.ceus-now.com/measuring-ram-usage-of-a-program/
